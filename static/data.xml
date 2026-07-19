@@ -1,0 +1,154 @@
+<root>
+    <home>
+        <profilePhoto>static/profile.png</profilePhoto>
+         <name>Angel Lyca A. Ruiz</name>
+        <tagline>Helping your ideas shine through simple designs</tagline>
+        <location>Poblacion District 1, Silago Southern Leyte</location>
+        <socialMedia>
+            <link platform="Facebook">https://www.facebook.com/share/1ALSgaDC74/?mibextid=wwXIfr</link>
+            <link platform="Instagram">https://www.instagram.com/yoingelll/</link>
+            <link platform="Tiktok">https://www.tiktok.com/@junryandfriends1</link>
+        </socialMedia>
+        <moreAboutMe>More About Me</moreAboutMe>
+    </home>
+    
+    <portfolio>
+        <project>
+            <title>TrackIt</title>
+            <description>A task management application developed using PHP. It allows users to create, update, and manage their daily tasks efficiently.</description>
+            <technologies>PHP, MySQL, HTML, CSS</technologies>
+            <link>https://github.com/ingellprettyy/TrackIt</link>
+            <image>static/trackitt.png</image>
+        </project>
+        <project>
+            <title>TrackIt(Daily Task Tracker)</title>
+            <description>An enhanced version of the TrackIt project, this PHP-based application offers additional features for tracking daily tasks, aiming to improve productivity.</description>
+            <technologies>PHP, MySQL, HTML, CSS, JavaScript</technologies>
+            <link>https://github.com/ingellprettyy/TrackIT-Daily-Task-Tracker-</link>
+            <image>static/img1.png</image>
+        </project>
+        <project>
+            <title>FoodOrdering</title>
+            <description>A PHP-based food ordering system that enables users to browse menus, place orders, and manage their food selections seamlessly.</description>
+            <technologies>PHP, MySQL, HTML, CSS, JavaScript</technologies>
+            <link>https://github.com/ingellprettyy/FoodOrdering</link>
+            <image>static/foodorderingg.png</image>
+        </project> 
+    </portfolio>
+
+    <skills>
+        <skill>
+            <name>HTML</name>
+            <level>70</level>
+        </skill>
+        <skill>
+            <name>CSS</name>
+            <level>50</level>
+        </skill>
+        <skill>
+            <name>PHP</name>
+            <level>20</level>
+        </skill>
+        <skill>
+            <name>Python</name>
+            <level>5</level>
+        </skill>
+    </skills>
+
+    <talents>
+        <talent>
+        <name>Dancing</name>
+        </talent>
+        <talent>
+        <name>Photography</name>
+        </talent>
+        <talent>
+        <name>Volleyball</name>
+        </talent>
+        <talent>
+        <name>Badminton</name>
+        </talent>
+    </talents>
+   
+    <organizations>
+        <organization>
+            <name>School Volleyball Team</name>
+            <role>Libero</role>
+            <years>2014-2016</years>
+        </organization>
+        <organization>
+            <name>Filipino Club</name>
+            <role>Membership Coordinator</role>
+            <years>2018-2019</years>
+        </organization>
+        <organization>
+            <name>Purok Community Council</name>
+            <role>Organizer</role>
+            <years>2021-2022</years>
+        </organization> 
+    </organizations>
+
+    <services>
+        <service>
+            <name>Photography</name>
+            <description>I offer simple yet heartfelt photography using mobile devices—perfect for special occasions, casual portraits, and creative projects. 
+                    My goal is to capture genuine moments, even on a budget.</description>
+        </service>
+        <service>
+            <name>Tiktok Affiliate Video Editing</name>
+            <description>I create short and simple videos for small TikTok affiliates. I help edit their clips by adding text, music, and smooth transitions to make the content more catchy and scroll-stopping. My goal is to help their product videos get noticed and clicked. </description>
+        </service>
+        <service>
+            <name>Basic Canva Design Help</name>
+            <description>I help students create and improve their Canva designs for school projects like presentations, posters, and resumes. I assist with layout, font choices, and overall look to make sure their work stands out and looks clean. </description>
+        </service>
+    </services>
+
+    <testimonials>
+        <testimonial>
+            <name>Joanne Valerio</name>
+            <relationship>Neighbor and Wedding Clients</relationship>
+            <message>I'm so thankful to Lyca for being there to capture one of the most important moments of my life. We couldn't afford a professional photographer, but she offered to help and took beautiful photos just using her phone. I'm forever grateful.</message>
+            <star>5</star>
+            <photo>static/rating1.jpg</photo>
+        </testimonial>
+        <testimonial>
+            <name>Renee Clare</name>
+            <relationship>Internet Friend and TikTok Affiliate</relationship>
+            <message>Ate lyca made really great videos for my TikTok products. The edits were clean and catchy—with text, transitions, and background music. Her help really boosted the attention my posts were getting.</message>
+            <star>5</star>
+            <photo>static/rating2.jpg</photo>
+        </testimonial>
+        <testimonial>
+            <name>Adrian Baron</name>
+            <relationship>Cousin</relationship>
+            <message>Lyca helped me design a clean and creative infographic for our school project. I wasn’t good with layouts, but she made it look neat and easy to understand. Super thankful!</message>
+            <star>4</star>
+            <photo>static/rating3.jpg</photo>
+        </testimonial>
+        <!-- Add more testimonials as needed -->
+    </testimonials>
+
+    <contact>
+        <info>
+            <location>Silago Southern Leyte</location>
+            <email>ruizangellyca@gmail.com</email>
+            <phone>+639283495834</phone>
+        </info>
+        <socials>
+            <social>
+            <platform>facebook</platform>
+            <url>https://www.facebook.com/share/1ALSgaDC74/?mibextid=wwXIfr</url>
+            </social>
+            <social>
+            <platform>instagram</platform>
+            <url>https://www.instagram.com/yoingelll/</url>
+            </social>
+            <social>
+            <platform>tiktok</platform>
+            <url>https://www.tiktok.com/@junryandfriends1</url>
+            </social>
+        </socials>
+    </contact>
+
+</root>

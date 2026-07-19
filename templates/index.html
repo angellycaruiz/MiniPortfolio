@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Angel Lyca A. Ruiz Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+   <!-- Burger Menu Button - REPLACE YOUR EXISTING BUTTON WITH THIS -->
+<button class="burger-menu" id="burger-menu" type="button" title="Toggle Navigation Menu" aria-label="Toggle Navigation Menu" aria-expanded="false">
+  <div class="burger-lines">
+      <div class="burger-line"></div>
+      <div class="burger-line"></div>
+      <div class="burger-line"></div>
+  </div>
+</button>
+
+<!-- Overlay for mobile -->
+<div class="overlay" id="overlay"></div>
+
+  <div class="container">
+    <nav class="sidebar" id="sidebar">
+
+        <div class="profile">
+          <img src="static/profile1.jpg" alt="Your Profile Photo">
+          <h4>My Portfolio</h4>
+        </div>
+        <ul>
+            <li><a href="#home"><i class="fas fa-house"></i> Home</a></li>
+            <li><a href="#portfolio"><i class="fas fa-briefcase"></i> Portfolio</a></li>
+            <li><a href="#skills-talents"><i class="fas fa-lightbulb"></i> Skills & Talents</a></li>
+            <li><a href="#organizations"><i class="fas fa-users"></i> Organizations</a></li>
+            <li><a href="#services"><i class="fas fa-handshake"></i> Services</a></li>
+            <li><a href="#testimonials"><i class="fas fa-comment-dots"></i> Testimonials</a></li>
+            <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+      </nav>
+
+    <main class="content">
+
+      <section id="home">
+          <div class="home-left">
+            <h1 id="home-name"></h1>
+            <p id="home-tagline"></p>
+            <p id="home-location"></p>
+            <div id="social-icons"></div>
+            <div id="more-about-me-wrapper"></div>
+          </div>
+  
+         <div class="home-right">
+         <div class="violet-circle"></div>
+        <div class="photo-wrapper">
+          <img id="home-photo" src="" alt="Profile Photo" />
+        </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <h2>Portfolio</h2>
+        <div class="projects-section" id="projects"></div>
+    </section>
+
+    <section id="skills-talents">
+        <h2>Skills & Talents</h2>
+        <div class="skills-talents-container">
+          <div class="skills" id="skills"></div>
+          <div class="talents" id="talents"></div>
+        </div>
+    </section>
+
+    <section id="organizations">
+        <h2>Organizations</h2>
+        <div id="organizations-list"></div>
+    </section>
+
+    <section id="services">
+        <h2>Services</h2>
+        <div id="services-list" class="services-grid"></div>
+    </section>
+      
+    <section id="testimonials">
+        <h2>Testimonials</h2>
+        <div class="testimonial-slider">
+          <div id="testimonial-track" class="testimonial-track"></div>
+          <div id="testimonial-dots" class="testimonial-dots"></div>
+        </div>
+    </section>
+  
+    <section id="contact">
+        <h2>Contact</h2>
+      
+        <div class="contact-headings">
+          <h3>Contact Information</h3>
+          <h3>Get in Touch</h3>
+        </div>
+      
+        <div class="contact-container">
+          <div class="contact-left-column">
+            <div class="contact-info" id="contact-info">
+              <!-- Location, email, phone inserted here by JS -->
+            </div>
+      
+            <div class="map-container">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125522.30700198213!2d125.03676906365381!3d10.534329699336737!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3307a9fdad196563%3A0xe8aecfcf876705e6!2sSilago%2C%20Southern%20Leyte!5e0!3m2!1sen!2sph!4v1748216153857!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+      
+          <div class="contact-form-container">
+            <form id="contact-form">
+              <input type="text" id="contact-name" placeholder="Your Name" required />
+              <input type="email" id="contact-email" placeholder="Your Email" required />
+              <input type="tel" id="contact-phone" placeholder="Your Phone" required />
+              <textarea id="contact-message" placeholder="Your Message" required></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+
+            <div id="popup-message" class="popup-message">
+              Thank you for reaching out! I'll get back to you soon.
+            </div>
+
+            <div id="contact-socials" class="socials"></div>
+          </div>
+        </div>
+    </section> 
+  </main>
+</div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
